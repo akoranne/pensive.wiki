@@ -1,1 +1,1 @@
-These my thoughts!!! 
+These are my thoughts!!! 
